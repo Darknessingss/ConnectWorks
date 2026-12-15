@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d820f623b8b39d841bbe30dbb3cb2edd, type: 3}
+  m_Name: Grove Cuirass
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryItemDefinition
+  _id: grove_cuirass
+  _displayName: "\u041a\u0438\u0440\u0430\u0441\u0430 \u0440\u043e\u0449\u0438"
+  _icon: {fileID: 21300000, guid: 861e4e3870354b4c8e6ac91c2ed65157, type: 3}
+  _maxStackSize: 1

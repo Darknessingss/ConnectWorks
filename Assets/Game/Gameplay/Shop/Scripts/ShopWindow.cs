@@ -1,4 +1,4 @@
-using System;
+п»їusing System;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
@@ -9,29 +9,24 @@ namespace StrangeGame.Shop
     public sealed class ShopWindow : MonoBehaviour
     {
         [SerializeField] private Transform _content;
-        [SerializeField] private ShopItemView _itemPrefab;
+        [SerializeField] private ShopItemCardView _itemPrefab;
         [SerializeField] private Button _closeButton;
         [SerializeField] private TMP_Text _statusText;
         [SerializeField] private ScrollRect _scrollRect;
-
-        private bool _isInitialized;
 
         public event Action<ShopItemDefinition> PurchaseRequested;
         public event Action CloseRequested;
 
         public void Initialize(IReadOnlyList<ShopItemDefinition> items)
         {
-            if (_isInitialized) return;
             foreach (ShopItemDefinition item in items)
             {
-               
-                ShopItemView view = Instantiate(_itemPrefab, _content);
+                ShopItemCardView view = Instantiate(_itemPrefab, _content);
 
                 view.gameObject.SetActive(true);
                 view.Bind(item, OnPurchaseRequested);
             }
             _closeButton.onClick.AddListener(OnCloseClicked);
-            _isInitialized = true;
         }
 
         public void Show()
@@ -53,19 +48,19 @@ namespace StrangeGame.Shop
             switch (result)
             {
                 case PurchaseResult.Success:
-                    _statusText.text = "Предмет куплен!";
+                    _statusText.text = "РџРѕРєСѓРїРєР° РІ СЂСЋРєР·Р°РєРµ";
                     break;
 
                 case PurchaseResult.NotEnoughResources:
-                    _statusText.text = "Недостаточно ресурсов.";
+                    _statusText.text = "РќРµРґРѕСЃС‚Р°С‚РѕС‡РЅРѕ Р·РѕР»РѕС‚Р°";
                     break;
 
                 case PurchaseResult.InventoryFull:
-                    _statusText.text = "В инвентаре нет места.";
+                    _statusText.text = "Р’ СЂСЋРєР·Р°РєРµ РЅРµС‚ РјРµСЃС‚Р°";
                     break;
 
                 default:
-                    _statusText.text = "Товар недоступен.";
+                    _statusText.text = "РўРѕРІР°СЂ РЅРµРґРѕСЃС‚СѓРїРµРЅ";
                     break;
             }
         }

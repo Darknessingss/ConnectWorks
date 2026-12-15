@@ -577,7 +577,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 4829353819561166745}
-        m_TargetAssemblyTypeName: GameOverManager, Assembly-CSharp
+        m_TargetAssemblyTypeName: GameOverController, Assembly-CSharp
         m_MethodName: LoadNextScene
         m_Mode: 1
         m_Arguments:
@@ -1411,7 +1411,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e251ff5ba99ead64f9ebbed68558692b, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ItemSlot
+  m_EditorClassIdentifier: Assembly-CSharp::HotbarController
   items:
   - {fileID: 5548111819833172836}
   - {fileID: 5641663683577760524}
@@ -2341,7 +2341,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 5479585331564761775}
-  - component: {fileID: 7974593553193503403}
   m_Layer: 5
   m_Name: Currency
   m_TagString: Untagged
@@ -2370,20 +2369,6 @@ RectTransform:
   m_AnchoredPosition: {x: 4.5, y: 2}
   m_SizeDelta: {x: -57, y: -14}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &7974593553193503403
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2382251017062493741}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d14da47b96bfc044fa196c3d91a3c917, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NewMonoBehaviourScript
-  _goldText: {fileID: 1932329445309165687}
-  _diamondText: {fileID: 3392713288194376673}
 --- !u!1 &2498366221716263383
 GameObject:
   m_ObjectHideFlags: 0
@@ -3356,7 +3341,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: b4fbdcd558c7f684eac78cb8d5a946fd, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GameOverManager
+  m_EditorClassIdentifier: Assembly-CSharp::GameOverController
   _gameOverPanel: {fileID: 3174793734457823210}
   targetSceneIndex: 0
 --- !u!1 &3191684656864303392
@@ -6981,7 +6966,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 4829353819561166745}
-        m_TargetAssemblyTypeName: GameOverManager, Assembly-CSharp
+        m_TargetAssemblyTypeName: GameOverController, Assembly-CSharp
         m_MethodName: RestartGame
         m_Mode: 1
         m_Arguments:
@@ -7381,7 +7366,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5a35314eefc70ef4e9afe32a4b77f536, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSettingsController
   musicSlider: {fileID: 5916270805093524945}
   sfxSlider: {fileID: 4567951783535822736}
   sensitivitySlider: {fileID: 87038363163959402}
@@ -8182,7 +8167,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d340f250ebd863948834a1584800a7bf, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Soundness
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerVitalsHud
   _hpBar: {fileID: 6205238460144569558}
   _hpText: {fileID: 6981949549850712792}
   _urmBar: {fileID: 6020235882086066086}

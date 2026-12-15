@@ -7,7 +7,7 @@ public interface IInventory
     IReadOnlyList<IInventorySlot> Slots { get; }
     event Action OnChanged;
 
-    bool TryAdd(IItemDefinition item, int amount, out int remaining);
+    bool TryAdd(IInventoryItemDefinition item, int amount, out int remaining);
     bool TryRemoveAt(int slotIndex, int amount);
     bool TryMoveOrSwap(int fromIndex, int toIndex);
 }

@@ -1,17 +1,17 @@
-using System;
+﻿using System;
 using UnityEngine;
 
 [Serializable]
 public class InventorySlot : IInventorySlot
 {
-    public int Index { get; } // ?
-    public IItemDefinition Item { get; private set; }
+    public int Index { get; }
+    public IInventoryItemDefinition Item { get; private set; }
     public int Amount { get; private set; }
     public bool IsEmpty => Item == null || Amount <= 0;
 
     public InventorySlot(int index) => Index = index;
 
-    public void Set(IItemDefinition item, int amount)
+    public void Set(IInventoryItemDefinition item, int amount)
     {
         Item = amount > 0 ? item : null;
         Amount = Mathf.Max(0, amount);

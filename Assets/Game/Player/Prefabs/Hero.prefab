@@ -1717,7 +1717,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a0dcff27aed55c54f92639799f45ded9, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::KTs.Practice.Scripts.Unit
+  m_EditorClassIdentifier: Assembly-CSharp::KTs.Practice.Scripts.CombatUnit
   _collider: {fileID: 2641825731468398505}
   _hitConfig:
     Prefab: {fileID: 3752884631886145158, guid: eb1e3716124fff246b7708141e541b53, type: 3}

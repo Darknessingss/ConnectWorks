@@ -771,7 +771,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5a35314eefc70ef4e9afe32a4b77f536, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SoundManager
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSettingsController
   musicSlider: {fileID: 311432760872299491}
   sfxSlider: {fileID: 7606439325740416575}
   sensitivitySlider: {fileID: 7414293641529052940}
@@ -3686,7 +3686,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 5137980978844678461}
-        m_TargetAssemblyTypeName: ExitGame, Assembly-CSharp
+        m_TargetAssemblyTypeName: QuitGameButton, Assembly-CSharp
         m_MethodName: Exit
         m_Mode: 0
         m_Arguments:
@@ -3708,7 +3708,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: c87dbeac75afa9d46adf794e811b11c5, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ExitGame
+  m_EditorClassIdentifier: Assembly-CSharp::QuitGameButton
 --- !u!1 &3360816047732869048
 GameObject:
   m_ObjectHideFlags: 0

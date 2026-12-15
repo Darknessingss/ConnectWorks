@@ -124,5 +124,5 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 26deafaa772e4f6aa3e4731c802c67c5, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::KTs.Practice.Scripts.Hitbox
+  m_EditorClassIdentifier: Assembly-CSharp::KTs.Practice.Scripts.AttackHitbox
   Ignore: []

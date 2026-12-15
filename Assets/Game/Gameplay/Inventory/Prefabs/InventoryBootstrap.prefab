@@ -43,7 +43,6 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 39fd1290db95a8e4ead25d410f9f7b1c, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InventoryBootstrap
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryInitializer
   _inventoryCapacity: 16
   _inventoryView: {fileID: 0}
-  _testItem: {fileID: 11400000, guid: 756b0b5b6dcac2b44b08efefb9fff575, type: 2}

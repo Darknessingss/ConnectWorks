@@ -452,17 +452,6 @@
                 },
                 {
                     "name": "",
-                    "id": "b4985f4d-e1a6-4543-84f6-a60271312511",
-                    "path": "<Keyboard>/i",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Keyboard&Mouse",
-                    "action": "Inventory",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "fbd9e9a1-87ef-47ce-b3ca-fee3a49f7593",
                     "path": "<Keyboard>/escape",
                     "interactions": "",
@@ -475,7 +464,7 @@
                 {
                     "name": "",
                     "id": "d428e83b-114b-4c5a-a99b-7591db36109f",
-                    "path": "<Keyboard>/tab",
+                    "path": "<Keyboard>/q",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",
@@ -508,7 +497,7 @@
                 {
                     "name": "",
                     "id": "20446639-745e-42f8-b6cb-80c42c93e5c8",
-                    "path": "<Keyboard>/b",
+                    "path": "<Keyboard>/tab",
                     "interactions": "",
                     "processors": "",
                     "groups": "Keyboard&Mouse",

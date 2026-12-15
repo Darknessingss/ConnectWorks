@@ -834,7 +834,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 04cedf4722184114bb62ab2e25ccfa64, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::InventoryView
+  m_EditorClassIdentifier: Assembly-CSharp::InventoryWindow
   _slotPrefab: {fileID: 3441610538691202207, guid: 3c0c55aba4be81147b60b165c0351eec, type: 3}
   _slotsContainer: {fileID: 6354105217466551362}
   _slotsPerPage: 8

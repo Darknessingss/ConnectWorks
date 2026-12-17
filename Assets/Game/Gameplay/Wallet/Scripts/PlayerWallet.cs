@@ -10,7 +10,7 @@ public class PlayerWallet : MonoBehaviour
 
     private void OnEnable()
     {
-        if (_currencyHolders == null) InitCurrencyHolders();
+        InitCurrencyHolders();
         WalletService.Init(this);
     }
 

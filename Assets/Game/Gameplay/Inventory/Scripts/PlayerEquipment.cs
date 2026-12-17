@@ -53,7 +53,7 @@ public class PlayerEquipment : MonoBehaviour
             if (slot.item.ID != item.ID || slot.equipped) continue;
             bag.TryRemoveAt(index, 1);
             slot.equipped = true;
-            hint.text = item.DisplayName + "   ·   Снять — нажми на предмет внизу";
+            hint.text = item.DisplayName + " · Снять - нажми на предмет внизу";
             Refresh();
             return;
         }
@@ -65,7 +65,7 @@ public class PlayerEquipment : MonoBehaviour
         {
             if (slot.item.ID != id) continue;
             slot.equipped = !slot.equipped;
-            hint.text = slot.item.DisplayName + (slot.equipped ? "   ·   В руке" : "   ·   В рюкзаке");
+            hint.text = slot.item.DisplayName + (slot.equipped ? " · В руке" : " · В рюкзаке");
             Refresh();
             return;
         }
@@ -79,7 +79,7 @@ public class PlayerEquipment : MonoBehaviour
             return;
         }
         slot.equipped = false;
-        hint.text = slot.item.DisplayName + "   ·   В рюкзаке";
+        hint.text = slot.item.DisplayName + " · В рюкзаке";
         Refresh();
     }
 

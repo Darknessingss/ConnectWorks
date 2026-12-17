@@ -7,7 +7,8 @@ public class EquipmentPickup : MonoBehaviour, IInteractable
 
     public void Interact()
     {
-        if (!inventory.AddItem(item)) return;
+        if (!inventory.AddItem(item)) 
+            return;
         gameObject.SetActive(false);
     }
 }

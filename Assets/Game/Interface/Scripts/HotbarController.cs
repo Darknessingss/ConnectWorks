@@ -52,9 +52,12 @@ public class HotbarController : MonoBehaviour
         if (item != null && PlayerEquipment.IsHandItem(item.ID))
         {
             bool resumeSword = selected >= 0 && item.ID == "forest_sword" && equipment.IsHeld(item.ID);
-            if (item.ID == "forest_sword") selected = -1;
-            if (resumeSword) Refresh();
-            else equipment.ToggleHand(item.ID);
+            if 
+                (item.ID == "forest_sword") selected = -1;
+            if 
+                (resumeSword) Refresh();
+            else 
+                equipment.ToggleHand(item.ID);
             return;
         }
 
@@ -70,7 +73,8 @@ public class HotbarController : MonoBehaviour
             int target = selected >= 0 ? selected : 0;
             for (int i = 0; i < items.Length; i++)
             {
-                if (!inventory.Slots[i].IsEmpty) continue;
+                if (!inventory.Slots[i].IsEmpty) 
+                    continue;
                 target = i;
                 break;
             }
@@ -104,7 +108,8 @@ public class HotbarController : MonoBehaviour
     {
         var item = selected < 0 ? null : inventory.Slots[selected].Item;
         int heal = item?.HealAmount ?? 0;
-        if (heal == 0) selected = -1;
+        if 
+            (heal == 0) selected = -1;
         potion.SetActive(heal > 0 && heal <= 25);
         largePotion.SetActive(heal > 25);
         sword.SetActive(swordDamage > 0 && selected < 0);

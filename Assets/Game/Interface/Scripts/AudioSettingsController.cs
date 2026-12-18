@@ -22,7 +22,8 @@ public sealed class AudioSettingsController : MonoBehaviour
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void StartBackground()
     {
-        if (music && ambience) return;
+        if (music && ambience) 
+            return;
 
         var root = new GameObject("Background Audio");
         DontDestroyOnLoad(root);
@@ -70,8 +71,10 @@ public sealed class AudioSettingsController : MonoBehaviour
 
     void Refresh()
     {
-        if (music) music.volume = musicSlider.value;
-        if (ambience) ambience.volume = sfxSlider.value;
+        if (music) 
+            music.volume = musicSlider.value;
+        if (ambience) 
+            ambience.volume = sfxSlider.value;
         musicValue.text = Mathf.RoundToInt(musicSlider.value * 100) + "%";
         sfxValue.text = Mathf.RoundToInt(sfxSlider.value * 100) + "%";
         sensitivityValue.text = Mathf.RoundToInt(sensitivitySlider.value * 100) + "%";

@@ -28,6 +28,4 @@ public class GameOverController : MonoBehaviour
         Time.timeScale = 1f;
         SceneManager.LoadScene(targetSceneIndex);
     }
-
-
 }

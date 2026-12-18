@@ -26,7 +26,6 @@ public class PlayerVitalsHud : MonoBehaviour
         hp = MaxHP;
         Refresh();
     }
-
     public void SetArmor(int value)
     {
         armor = value;
@@ -35,7 +34,8 @@ public class PlayerVitalsHud : MonoBehaviour
 
     public bool TryHeal(float amount)
     {
-        if (lives == 0 || hp >= MaxHP) return false;
+        if (lives == 0 || hp >= MaxHP) 
+            return false;
         hp = Mathf.Min(MaxHP, hp + amount);
         Refresh();
         return true;

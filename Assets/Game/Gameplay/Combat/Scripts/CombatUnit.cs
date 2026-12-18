@@ -53,7 +53,8 @@ namespace KTs.Practice.Scripts
 
         private void FixedUpdate()
         {
-            if (!target || _unitConfig.Health <= 0) return;
+            if (!target || _unitConfig.Health <= 0) 
+                return;
             if (movement.InputBlocked)
             {
                 Move(Vector3.zero);
@@ -83,7 +84,8 @@ namespace KTs.Practice.Scripts
             Move(distance > 3.2f * 3.2f ? offset.normalized : Vector3.zero);
 
             if (distance > attackRange * attackRange || elevation > 3f || Time.time < nextAttack) return;
-            if (!CanSeePlayer()) return;
+            if (!CanSeePlayer()) 
+                return;
             nextAttack = Time.time + attackInterval;
             target.TakeDamage(_unitConfig.Damage);
         }
